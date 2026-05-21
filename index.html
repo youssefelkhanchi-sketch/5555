@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 Wax Momkin tkoni Habibti?</title>
+    <meta name="description" content="A romantic love proposal — Will you be my girlfriend?">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Anti-Gravity Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Decorative Border -->
+    <div class="decorative-border"></div>
+
+    <!-- Corner Ornaments -->
+    <span class="corner-ornament tl">❧</span>
+    <span class="corner-ornament tr">❧</span>
+    <span class="corner-ornament bl">❧</span>
+    <span class="corner-ornament br">❧</span>
+
+    <!-- CSS Sparkles -->
+    <div class="sparkle" style="top:12%;left:8%;animation-delay:0s;"></div>
+    <div class="sparkle" style="top:25%;left:85%;animation-delay:0.7s;"></div>
+    <div class="sparkle" style="top:60%;left:15%;animation-delay:1.4s;"></div>
+    <div class="sparkle" style="top:75%;left:90%;animation-delay:2.1s;"></div>
+    <div class="sparkle" style="top:40%;left:5%;animation-delay:0.3s;"></div>
+    <div class="sparkle" style="top:88%;left:45%;animation-delay:1.8s;"></div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="proposal-card" id="proposal-card">
+            <!-- Question Phase -->
+            <div id="question-phase">
+                <h1 class="question-title" id="question-title">
+                    Noha wax t9abli t3odi zawjati 60 3am jaya ?
+                </h1>
+
+                <div class="heart-divider">
+                    <span class="line"></span>
+                    <span class="heart-icon">♥</span>
+                    <span class="line"></span>
+                </div>
+
+                <div class="gif-container">
+                    <img id="cat-gif" src="https://media.tenor.com/EBV7OT7ACfwAAAAj/u-u-qua-qua-u-quaa.gif"
+                        alt="شخصية لطيفة">
+                </div>
+
+                <div class="buttons" id="buttons-area">
+                    <button id="yes-btn">Oui ya lmajnon! 💕</button>
+                    <button id="no-btn">لا.</button>
+                </div>
+
+                <div id="tease-toast"></div>
+            </div>
+
+            <!-- Celebration Phase (hidden initially) -->
+            <div id="celebration-phase" style="display:none;">
+                <div class="celebration-text" id="celebration-content">
+                    <h1 class="celebration-title">أعدك بأن أكون افضل حبيب ❤️</h1>
+
+                    <div class="heart-divider">
+                        <span class="line"></span>
+                        <span class="heart-icon">♥</span>
+                        <span class="line"></span>
+                    </div>
+
+                    <div class="gif-container">
+                        <img id="celebration-gif" src="https://media.tenor.com/eNHbizSfVb0AAAAj/lovemode-cute.gif"
+                            alt="احتفال"
+                            style="width:220px;height:220px;object-fit:contain;border-radius:20px;filter:drop-shadow(0 6px 20px rgba(155,35,53,0.15));">
+                    </div>
+
+                    <p class="celebration-sub">شكرا لحبك نهتي 💗</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bg-music" loop autoplay muted>
+        <source src="music/beabadoobee - Glue Song (Lyrics).mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="music-toggle" title="تبديل الموسيقى">🔊</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
